@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <title>Curso</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <header>
+            <h1>Seja bem-vindo!</h1>
+        </header>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="links.html">Links</a></li>
+            </ul>
+        </nav>
+
+        <section class="redes">
+
+            <figure>
+                <a href="https://discord.gg/5a7gqpEdP" target="_blank">
+                    <img src="imagem/perfils/dc.png" alt="Discord">
+                </a>
+                <figcaption>Discord</figcaption>
+            </figure>
+
+            <figure>
+                <a href="https://www.instagram.com/jojbs_silvajx" target="_blank">
+                    <img src="imagem/perfils/insta.jpeg" alt="Instagram">
+                </a>
+                <figcaption>Instagram</figcaption>
+            </figure>
+
+            <figure>
+                <a href="https://www.tiktok.com/@_mem_sad" target="_blank">
+                    <img src="imagem/perfils/tiktok.png" alt="TikTok">
+                </a>
+                <figcaption>TikTok</figcaption>
+            </figure>
+
+        </section>
+            <section class="pix">
+                <h2>PIX</h2>
+
+                <img src="imagem/pix/pix.png" alt="QR Code do PIX">
+
+                <p id="chavePix">robsonjxsilva62@gmail.com</p>
+
+                <button onclick="copiarPix()">Copiar chave PIX</button>
+            </section>
+
+        <footer>
+            <p>Cachoeirinha, Rio Grande do Sul</p>
+        </footer>
+ 
+    </div>
+
+    <script>
+    function copiarPix( ) {
+        const chave = 
+        document.getElementById("chavePix").innerText;
+        navigator.clipboard.writeText(chave);
+        alert("Chave Pix copiada com sucesso!");
+    }
+    </script>
+
+</body>
+</html>
+
+        
